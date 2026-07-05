@@ -1,0 +1,25 @@
+# Gradle
+build/
+.gradle/
+*.gradle
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Java
+*.class
+*.jar
+*.log
+
+# Minecraft
+run/
+runs/
+out/
+
+# Environment
+.env

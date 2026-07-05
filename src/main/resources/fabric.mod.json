@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "nightclient",
+  "version": "${version}",
+  "name": "NightClient",
+  "description": "Dark, gamer-themed client utility mod for Minecraft 1.8.9 (Fabric)",
+  "authors": [
+    "abdulyayymc-star"
+  ],
+  "contact": {
+    "homepage": "https://github.com/abdulyayymc-star/Nitro-Client"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.nightclient.NightClientClient"
+    ]
+  },
+  "mixins": [
+    "nightclient.mixins.json"
+  ]
+}
